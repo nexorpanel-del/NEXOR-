@@ -1,20 +1,28 @@
-# NEXOR Gime — 3D Web Game
+# NEXOR Gime — 3D Adventure
 
-A browser-based third-person 3D exploration prototype with keyboard and touch movement, jumping, character selection, GLB loading, and a simple generated environment.
+A Persian browser-based third-person 3D adventure prototype built with Three.js.
 
-## Run
-Open `index.html` through a static web server (for example GitHub Pages). ES modules and GLTF assets do not work reliably from a local `file://` URL.
+## Gameplay
+- Choose one of three characters
+- Walk and jump around a generated 3D arena
+- Collect all 8 glowing crystals
+- Reach the blue portal to complete the stage
+- Keyboard controls and touch buttons for phones
+- GLB model loading with fallback character if an asset is missing
 
-## Character files
-Put the supplied models in `assets/` with these exact names:
-- `black-ninja-character.glb`
-- `crawling-zombie.glb`
-- `mint-animated-black-ninja-character.glb`
+## Character model assets
+The game loads these exact files from the `assets/` directory:
+- `assets/black-ninja-character.glb`
+- `assets/crawling-zombie.glb`
+- `assets/mint-animated-black-ninja-character.glb`
 
-If a model is missing, the game displays a simple placeholder character instead.
+The original ZIP supplied for this project contains all three models. They still need to be uploaded as binary files into `assets/` in this repository; the GitHub text-file connector cannot directly transfer ZIP/GLB binary attachments. Once uploaded, the character selector will load them automatically.
 
 ## Controls
-- PC: WASD / arrow keys to move, Space to jump
-- Mobile: on-screen directional pad and jump button
+- Desktop: WASD or arrow keys to move; Space to jump
+- Mobile: on-screen direction pad and jump button
 
-This is an early playable prototype, not a finished level or multiplayer game.
+## Publish
+Enable GitHub Pages with the GitHub Actions workflow in `.github/workflows/pages.yml`. Project URL format: `https://nexorpanel-del.github.io/NEXOR-/`.
+
+This is a playable prototype stage; it is not multiplayer yet.
